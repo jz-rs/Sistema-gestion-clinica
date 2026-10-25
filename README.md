@@ -7,6 +7,10 @@
 
 Aplicación de escritorio para gestionar la atención en consultorios externos de una clínica privada: registro de pacientes, emisión de órdenes de consulta con número de turno correlativo y consulta de turnos del día.
 
+![Pantalla de Recepción: consulta de paciente por DNI](docs/img/ui-ux.webp)
+
+*Pantalla de Recepción: se consulta al paciente por DNI y desde ahí se accede al listado de pacientes y a los turnos.*
+
 ## Estado
 
 | Módulo | Estado |
@@ -36,6 +40,10 @@ Aplicación en capas con JavaFX (FXML + CSS) y acceso a datos por JDBC.
 | Acceso a datos | `dao` | Consultas SQL con `PreparedStatement` |
 
 Patrones: **DAO** (interfaz genérica `Dao<T>`), **DTO**, **Singleton** para la conexión (`ConexionSql`) y **Estrategia** para el cálculo de costos, que está definido en el diseño y figura entre los próximos pasos.
+
+### Modelo de dominio
+
+![Diagrama de clases: personas, pacientes, órdenes de consulta, servicios y turnos](docs/img/diagrama-clases.webp)
 
 ## Cómo ejecutarlo
 
@@ -76,8 +84,11 @@ sistema-gestion-clinica/
 │   └── pom.xml
 └── docs/
     ├── Especificacion-funcional-y-diseno.pdf
-    └── Diagramas-UML.pdf
+    ├── Diagramas-UML.pdf
+    └── img/                    Imágenes del README
 ```
+
+![El proyecto en NetBeans: paquetes controlador, dao y dto](docs/img/programacion.webp)
 
 ## Próximos pasos
 
