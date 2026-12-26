@@ -7,6 +7,8 @@
 
 Aplicación de escritorio para gestionar la atención en consultorios externos de una clínica privada: registro de pacientes, emisión de órdenes de consulta con número de turno correlativo y consulta de turnos del día.
 
+**Año:** 2024
+
 ![Pantalla de Recepción: consulta de paciente por DNI](docs/img/ui-ux.webp)
 
 *Pantalla de Recepción: se consulta al paciente por DNI y desde ahí se accede al listado de pacientes y a los turnos.*
